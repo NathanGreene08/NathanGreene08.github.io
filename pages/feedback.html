@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Basic HTML -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Computer Setup</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<!-- Semantic HTML -->
+<body>
+    <header>
+        <img src="../assets/images/computer-types-1.jpg" alt="A woman on a computer" width="250">
+        <nav>
+            <a href="../pages/about.html">About Me</a>
+            <a href="../pages/tips.html">Tips and Help</a>
+            <a href="../index.html">Return Home</a>
+            <a href="../pages/feedback.html">Send Feedback</a>
+            <a href="../pages/contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <!-- Form -->
+        <h1>Send your Feedback</h1>
+        <p>Tell us what you think of the information on this site</p>
+        <form id="feedback">
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Ex. John Doe" required>
+            <br>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="Ex. name@example.com" required>
+            
+            <p>Did our website help you to your ability?</p>
+            <input type="radio" value="yes" id="yes" name="button">
+            <label for="yes">Yes</label>
+            <input type="radio" value="no" id="no" name="button">
+            <label for="no">No</label>
+
+            <p>Where did you learn about this site?</p>
+            <select id="dropdown">
+                <option>Select Here</option>
+                <option>Advertisements</option>
+                <option>Recommended</option>
+                <option>Google</option>
+            </select>
+
+            <p>Would you recommend this website to others?</p>
+            <input id="yesrecommend" type="radio" value="yes">
+            <label for="yesrecommend">Yes</label>
+            <input id="norecommend" type="radio" value="no">
+            <label for="norecommend">No</label>
+
+            <p>For other comments, type here</p>
+            <textarea name="textarea" placeholder="Enter other comments"></textarea>
+            <br>
+            <button>Submit</button>
+        </form>
+    </main>
+</body>
+
+</html>
